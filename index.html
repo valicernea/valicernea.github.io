@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valentin Cernea — Director tehnic, 4GPS International SRL</title>
+<meta name="description" content="Valentin Cernea — director tehnic, 4GPS International SRL. Sisteme telematice, edge computing, fuziune multi-canal de identificare și detecție a fraudei pentru autorizarea autonomă a alimentării cu fluide.">
+<meta name="author" content="Valentin Cernea">
+<meta property="og:title" content="Valentin Cernea — Director tehnic, 4GPS International SRL">
+<meta property="og:description" content="Sisteme telematice, edge computing, fuziune multi-canal de identificare și detecție a fraudei pentru autorizarea autonomă a alimentării cu fluide.">
+<meta property="og:type" content="profile">
+<style>
+:root{
+  --bg:#ffffff; --fg:#1a1d21; --muted:#5c6570; --line:#e3e7eb;
+  --accent:#0f5d7a; --accent-soft:#e8f2f6; --card:#f7f9fa; --todo:#fff3c4; --todo-fg:#6b5300;
+  --maxw:52rem;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#14171a; --fg:#e6e9ec; --muted:#98a1ab; --line:#2a3036;
+         --accent:#6cc0dd; --accent-soft:#17303a; --card:#1b1f23; --todo:#4a3d10; --todo-fg:#f5df9a; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:400 16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  padding:0 1.25rem 5rem;
+}
+.wrap{max-width:var(--maxw); margin:0 auto}
+
+/* ---------- header ---------- */
+header{padding:3.5rem 0 2rem; border-bottom:1px solid var(--line)}
+.topbar{display:flex; justify-content:flex-end; margin-bottom:2rem}
+.lang{
+  display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden;
+  font-size:.8rem; letter-spacing:.03em;
+}
+.lang button{
+  appearance:none; border:0; background:transparent; color:var(--muted);
+  padding:.35rem .85rem; cursor:pointer; font:inherit; font-weight:600;
+}
+.lang button[aria-pressed="true"]{background:var(--accent); color:#fff}
+h1{font-size:clamp(1.9rem,5vw,2.6rem); line-height:1.15; margin:0 0 .35rem; letter-spacing:-.02em}
+.role{font-size:1.08rem; color:var(--fg); margin:0 0 .15rem; font-weight:600}
+.org{color:var(--muted); margin:0 0 1.5rem}
+.contact{list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:.45rem 1.4rem; font-size:.94rem}
+.contact a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+.contact a:hover{border-bottom-color:var(--accent)}
+
+/* ---------- sections ---------- */
+section{padding:2.4rem 0; border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{
+  font-size:.78rem; text-transform:uppercase; letter-spacing:.13em; color:var(--muted);
+  margin:0 0 1.2rem; font-weight:700;
+}
+h3{font-size:1.02rem; margin:1.6rem 0 .35rem; font-weight:600}
+h3:first-of-type{margin-top:0}
+p{margin:0 0 1rem}
+p:last-child{margin-bottom:0}
+ul.plain{margin:0 0 1rem; padding-left:1.15rem}
+ul.plain li{margin-bottom:.4rem}
+
+.lead{font-size:1.06rem}
+.meta{color:var(--muted); font-size:.9rem; margin:0 0 .5rem}
+
+/* ---------- expertise chips ---------- */
+.chips{display:flex; flex-wrap:wrap; gap:.45rem; margin:0; padding:0; list-style:none}
+.chips li{
+  background:var(--accent-soft); color:var(--accent); border-radius:6px;
+  padding:.3rem .7rem; font-size:.86rem; font-weight:500;
+}
+
+/* ---------- project card ---------- */
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:10px;
+  padding:1.4rem 1.5rem; margin:0 0 1.2rem;
+}
+.card h3{margin-top:0}
+.card .meta{margin-bottom:.9rem}
+
+/* ---------- entries (experience / education) ---------- */
+.entry{margin-bottom:1.6rem}
+.entry:last-child{margin-bottom:0}
+.entry .when{color:var(--muted); font-size:.88rem; font-variant-numeric:tabular-nums}
+.entry .what{font-weight:600; margin:.1rem 0 .3rem}
+
+/* ---------- skills table ---------- */
+.skills{display:grid; grid-template-columns:11rem 1fr; gap:.55rem 1.2rem; font-size:.95rem}
+.skills dt{color:var(--muted); font-weight:600}
+.skills dd{margin:0}
+@media (max-width:520px){ .skills{grid-template-columns:1fr; gap:.15rem 0}
+  .skills dd{margin-bottom:.7rem} }
+
+footer{padding:2.5rem 0 0; color:var(--muted); font-size:.86rem}
+footer a{color:var(--accent)}
+
+/* ---------- placeholders to fill in before publishing ---------- */
+.todo{background:var(--todo); color:var(--todo-fg); padding:0 .3em; border-radius:3px; font-weight:600}
+
+/* ---------- language switching ---------- */
+[data-lang]{display:none}
+html[lang="ro"] [data-lang="ro"]{display:revert}
+html[lang="en"] [data-lang="en"]{display:revert}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="topbar">
+    <div class="lang" role="group" aria-label="Language / Limbă">
+      <button type="button" data-set-lang="ro" aria-pressed="true">RO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <h1>Valentin Cernea</h1>
+  <p class="role">
+    <span data-lang="ro">Director tehnic</span>
+    <span data-lang="en">Chief Technology Officer</span>
+  </p>
+  <p class="org">
+    4GPS International SRL ·
+    <span data-lang="ro">București, România</span>
+    <span data-lang="en">Bucharest, Romania</span>
+  </p>
+
+  <ul class="contact">
+    <li><a href="mailto:office.valicernea@gmail.com">office.valicernea@gmail.com</a></li>
+    <li><a href="https://orcid.org/0009-0003-5627-6217" rel="me">ORCID 0009-0003-5627-6217</a></li>
+    <li><a href="https://4gps.ro" rel="noopener">4gps.ro</a></li>
+  </ul>
+</header>
+
+<!-- ============ DESPRE / ABOUT ============ -->
+<section id="despre">
+  <h2><span data-lang="ro">Despre</span><span data-lang="en">About</span></h2>
+
+  <div data-lang="ro">
+    <p class="lead">
+      Sunt director tehnic la 4GPS International SRL, companie românească de telematică și
+      monitorizare GPS a flotelor, cu soluție proprie aflată în exploatare la clienți comerciali.
+      Activitatea mea se situează la intersecția dintre <strong>sistemele embedded / edge computing</strong>,
+      <strong>telematica vehiculelor</strong> și <strong>metodele de decizie automată sub incertitudine</strong>.
+    </p>
+    <p>
+      În ultimii 8 ani am proiectat și pus în operare sisteme distribuite care
+      colectează, corelează și validează date provenite de la echipamente eterogene aflate în teren —
+      unități telematice de bord, senzori, echipamente industriale de stație — în condiții reale de
+      conectivitate intermitentă, unde corectitudinea deciziei nu poate depinde de disponibilitatea rețelei.
+    </p>
+    <p>
+      Direcția mea curentă de cercetare-dezvoltare este <strong>autorizarea autonomă a alimentării cu
+      fluide</strong> (carburant, AdBlue) la stațiile proprii ale operatorilor de flote: fuziunea
+      probabilistică a mai multor canale independente de identificare a vehiculului și detecția
+      nesupervizată a tiparelor de fraudă, ambele executabile pe un nod edge cu resurse limitate,
+      funcțional integral offline.
+    </p>
+  </div>
+
+  <div data-lang="en">
+    <p class="lead">
+      I am the Chief Technology Officer of 4GPS International SRL, a Romanian fleet telematics and
+      GPS monitoring company operating its own solution with commercial customers. My work sits at the
+      intersection of <strong>embedded systems and edge computing</strong>, <strong>vehicle telematics</strong>
+      and <strong>automated decision-making under uncertainty</strong>.
+    </p>
+    <p>
+      Over the past 8 years I have designed and operated distributed systems
+      that collect, correlate and validate data from heterogeneous field equipment — on-board telematics
+      units, sensors, industrial forecourt devices — under real-world intermittent connectivity, where
+      decision correctness cannot depend on network availability.
+    </p>
+    <p>
+      My current R&amp;D focus is <strong>autonomous fluid dispensing authorisation</strong> (fuel, AdBlue)
+      at fleet operators' private stations: probabilistic fusion of several independent vehicle
+      identification channels combined with unsupervised fraud-pattern detection, both executable on a
+      resource-constrained edge node and fully functional offline.
+    </p>
+  </div>
+</section>
+
+<!-- ============ DOMENII DE EXPERTIZĂ ============ -->
+<section id="expertiza">
+  <h2><span data-lang="ro">Domenii de expertiză</span><span data-lang="en">Areas of expertise</span></h2>
+
+  <div data-lang="ro"><ul class="chips">
+    <li>Telematică și monitorizare GPS a flotelor</li>
+    <li>Edge computing · sisteme offline-first</li>
+    <li>Fuziune multi-senzor pentru identificare</li>
+    <li>Detecție de anomalii și anti-fraudă</li>
+    <li>Integrare cu echipamente industriale (pompe, ATG)</li>
+    <li>Sisteme distribuite tolerante la deconectare</li>
+    <li>Arhitecturi multi-tenant</li>
+    <li>Viziune computerizată aplicată (ANPR)</li>
+    <li>Protocoale IoT industriale (MQTT, mTLS)</li>
+    <li>Conformitate GDPR și metrologie legală</li>
+  </ul></div>
+
+  <div data-lang="en"><ul class="chips">
+    <li>Fleet telematics and GPS monitoring</li>
+    <li>Edge computing · offline-first systems</li>
+    <li>Multi-sensor fusion for identification</li>
+    <li>Anomaly detection and fraud analytics</li>
+    <li>Industrial equipment integration (dispensers, ATG)</li>
+    <li>Disconnection-tolerant distributed systems</li>
+    <li>Multi-tenant architectures</li>
+    <li>Applied computer vision (ANPR)</li>
+    <li>Industrial IoT protocols (MQTT, mTLS)</li>
+    <li>GDPR compliance and legal metrology</li>
+  </ul></div>
+</section>
+
+<!-- ============ CERCETARE-DEZVOLTARE ============ -->
+<section id="cercetare">
+  <h2><span data-lang="ro">Activitate de cercetare-dezvoltare</span><span data-lang="en">Research &amp; development</span></h2>
+
+  <div class="card">
+    <h3>
+      <span data-lang="ro">Motor de decizie prin fuziune multi-canal și detecție nesupervizată a fraudei
+        pentru autorizarea autonomă a alimentării cu fluide</span>
+      <span data-lang="en">Multi-channel fusion decision engine with unsupervised fraud detection for
+        autonomous fluid dispensing authorisation</span>
+    </h3>
+    <p class="meta">
+      <span data-lang="ro">2026 – prezent · 4GPS International SRL · în dezvoltare</span>
+      <span data-lang="en">2026 – present · 4GPS International SRL · under development</span>
+    </p>
+
+    <div data-lang="ro">
+      <p>
+        Problema tehnică: la stațiile proprii ale operatorilor de flote, pierderile prin alimentări
+        neautorizate și sustragere de carburant („shrinkage") reprezintă tipic 5–15% din costul
+        carburantului. Soluțiile comerciale existente identifică vehiculul pe un singur canal, sunt legate
+        de un producător de echipamente și nu tratează formal degradarea sau falsificarea unui canal.
+      </p>
+      <p>Contribuția tehnică pe care o dezvoltăm:</p>
+      <ul class="plain">
+        <li><strong>Fuziune probabilistică pe trei canale independente</strong> — recunoașterea plăcuței
+          de înmatriculare (ANPR), corelarea GPS + VIN prin geofencing pe insula pompei, și inelul de
+          rezervor (RFID/inductiv) — combinate într-un scor unic de încredere, ponderat pe fiabilitatea
+          fiecărui canal, care rămâne valid când un canal se degradează sau lipsește.</li>
+        <li><strong>Detecție nesupervizată a fraudei</strong> — scoring de risc per tranzacție (Isolation
+          Forest + profilare comportamentală z-score) pe linii de bază adaptive per vehicul și per flotă:
+          volum peste capacitatea rezervorului, debit anormal, alimentări-fantomă, inconsistență
+          kilometraj/consum.</li>
+        <li><strong>Arhitectură edge-first, agnostică la producător</strong> — decizia de autorizare se ia
+          local, în stație, cu funcționare corectă la mai multe zile fără conectivitate; integrarea cu
+          pompe și sisteme de măsurare a rezervoarelor (IFSF, Gilbarco Two-Wire, Veeder-Root TLS) se face
+          prin contracte de driver standardizate cu suită de conformitate.</li>
+      </ul>
+      <p>
+        Stadiul actual: schelet software end-to-end funcțional — cele trei canale prototipizate, motorul
+        de fuziune, modulele de detecție a anomaliilor, interfețele standardizate cu echipamentele și o
+        suită de testare unitară, de integrare, de conformitate și end-to-end.
+      </p>
+    </div>
+
+    <div data-lang="en">
+      <p>
+        Technical problem: at fleet operators' private stations, losses from unauthorised dispensing and
+        fuel siphoning ("shrinkage") typically account for 5–15% of fuel cost. Existing commercial systems
+        identify the vehicle through a single channel, are locked to one equipment vendor, and do not
+        formally address channel degradation or spoofing.
+      </p>
+      <p>The technical contribution under development:</p>
+      <ul class="plain">
+        <li><strong>Probabilistic fusion across three independent channels</strong> — automatic number
+          plate recognition (ANPR), GPS + VIN correlation via pump-island geofencing, and tank-ring
+          (RFID/inductive) identification — combined into a single confidence-weighted score that remains
+          valid when one channel degrades or is unavailable.</li>
+        <li><strong>Unsupervised fraud detection</strong> — per-transaction risk scoring (Isolation Forest
+          plus z-score behavioural profiling) against adaptive per-vehicle and per-fleet baselines:
+          volume exceeding tank capacity, abnormal flow rate, phantom refuellings, odometer/consumption
+          inconsistency.</li>
+        <li><strong>Vendor-agnostic, edge-first architecture</strong> — the authorisation decision is made
+          locally at the station and stays correct through multi-day connectivity loss; integration with
+          dispensers and automatic tank gauges (IFSF, Gilbarco Two-Wire, Veeder-Root TLS) goes through
+          standardised driver contracts with a conformance suite.</li>
+      </ul>
+      <p>
+        Current status: a working end-to-end software skeleton — all three channels prototyped, the fusion
+        engine, the anomaly-detection modules, standardised equipment interfaces, and a unit, integration,
+        conformance and end-to-end test suite.
+      </p>
+    </div>
+  </div>
+
+  <h3><span data-lang="ro">Interese de cercetare</span><span data-lang="en">Research interests</span></h3>
+  <ul class="plain" data-lang="ro">
+    <li>Scheme optime de ponderare în fuziunea de identitate sub observabilitate parțială</li>
+    <li>Robustețea adversarială a identificării multi-canal (rezistență la spoofing per canal)</li>
+    <li>Calibrarea detecției de anomalii pe populații eterogene, cu date puțin etichetate</li>
+    <li>Garanții de corectitudine a deciziei în sisteme edge deconectate</li>
+  </ul>
+  <ul class="plain" data-lang="en">
+    <li>Optimal weighting schemes for identity fusion under partial observability</li>
+    <li>Adversarial robustness of multi-channel identification (per-channel spoofing resistance)</li>
+    <li>Calibrating anomaly detection over heterogeneous populations with sparse labels</li>
+    <li>Decision-correctness guarantees in disconnected edge systems</li>
+  </ul>
+</section>
+
+<!-- ============ EXPERIENȚĂ ============ -->
+<section id="experienta">
+  <h2><span data-lang="ro">Experiență profesională</span><span data-lang="en">Professional experience</span></h2>
+
+  <div class="entry">
+    <p class="when">2018 – <span data-lang="ro">prezent</span><span data-lang="en">present</span></p>
+    <p class="what">
+      <span data-lang="ro">Director tehnic — 4GPS International SRL</span>
+      <span data-lang="en">Chief Technology Officer — 4GPS International SRL</span>
+    </p>
+    <div data-lang="ro">
+      <p>
+        Responsabil de direcția tehnologică a companiei: arhitectura platformei de telematică aflate în
+        exploatare, integrarea cu echipamente de bord și de teren, infrastructura de colectare și
+        procesare a datelor de flotă, și programul de cercetare-dezvoltare pentru linia de produs de
+        autorizare a alimentării.
+      </p>
+    </div>
+    <div data-lang="en">
+      <p>
+        Responsible for the company's technology direction: architecture of the telematics platform in
+        production, integration with on-board and field equipment, the fleet data collection and
+        processing infrastructure, and the R&amp;D programme for the dispensing-authorisation product line.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCAȚIE ============ -->
+<section id="educatie">
+  <h2><span data-lang="ro">Educație</span><span data-lang="en">Education</span></h2>
+
+  <div class="entry">
+    <p class="when"><span data-lang="ro">Promoția 2025</span><span data-lang="en">Class of 2025</span></p>
+    <p class="what">
+      <span data-lang="ro">Inginer — Facultatea de Transporturi</span>
+      <span data-lang="en">Engineer's degree — Faculty of Transports (transport engineering)</span>
+    </p>
+    <p class="meta">
+      <span data-lang="ro">Universitatea Politehnica din București</span>
+      <span data-lang="en">Politehnica University of Bucharest, Romania</span>
+    </p>
+    <p>
+      <span data-lang="ro"><strong>Șef de promoție.</strong></span>
+      <span data-lang="en"><strong>Valedictorian</strong> — ranked first in the graduating class.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ COMPETENȚE TEHNICE ============ -->
+<section id="competente">
+  <h2><span data-lang="ro">Competențe tehnice</span><span data-lang="en">Technical skills</span></h2>
+
+  <div data-lang="ro"><dl class="skills">
+    <dt>Limbaje</dt><dd>Go, TypeScript/JavaScript, SQL, Python</dd>
+    <dt>Edge / embedded</dt><dd>Linux embedded (arm64/amd64), SQLite (WAL), sincronizare offline-first cu outbox</dd>
+    <dt>Cloud și date</dt><dd>PostgreSQL, Redis, arhitecturi multi-tenant, jurnal de audit imutabil</dd>
+    <dt>Comunicații</dt><dd>MQTT 5 over mTLS, HTTPS, protocoale telematice de bord</dd>
+    <dt>Echipamente</dt><dd>Pompe (IFSF, Gilbarco Two-Wire), ATG Veeder-Root TLS, cititoare RFID, camere ANPR</dd>
+    <dt>ML aplicat</dt><dd>Detecție de anomalii (Isolation Forest, profilare statistică), inferență ONNX pe edge</dd>
+    <dt>Operare</dt><dd>Terraform, Ansible, OpenTelemetry, Grafana</dd>
+    <dt>Conformitate</dt><dd>GDPR (date de localizare și biometrice indirecte), metrologie legală</dd>
+  </dl></div>
+
+  <div data-lang="en"><dl class="skills">
+    <dt>Languages</dt><dd>Go, TypeScript/JavaScript, SQL, Python</dd>
+    <dt>Edge / embedded</dt><dd>Embedded Linux (arm64/amd64), SQLite (WAL), offline-first outbox synchronisation</dd>
+    <dt>Cloud &amp; data</dt><dd>PostgreSQL, Redis, multi-tenant architectures, immutable audit logging</dd>
+    <dt>Communications</dt><dd>MQTT 5 over mTLS, HTTPS, on-board telematics protocols</dd>
+    <dt>Field equipment</dt><dd>Dispensers (IFSF, Gilbarco Two-Wire), Veeder-Root TLS ATG, RFID readers, ANPR cameras</dd>
+    <dt>Applied ML</dt><dd>Anomaly detection (Isolation Forest, statistical profiling), ONNX edge inference</dd>
+    <dt>Operations</dt><dd>Terraform, Ansible, OpenTelemetry, Grafana</dd>
+    <dt>Compliance</dt><dd>GDPR (location and indirect biometric data), legal metrology</dd>
+  </dl></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div data-lang="ro">
+    <p>
+      Email: <a href="mailto:office.valicernea@gmail.com">office.valicernea@gmail.com</a><br>
+      Organizație: 4GPS International SRL, Str. Focșani nr. 23, București, România<br>
+      Deschis la colaborări de cercetare cu universități și institute naționale de cercetare-dezvoltare
+      pe temele de mai sus.
+    </p>
+  </div>
+  <div data-lang="en">
+    <p>
+      Email: <a href="mailto:office.valicernea@gmail.com">office.valicernea@gmail.com</a><br>
+      Organisation: 4GPS International SRL, 23 Focșani Street, Bucharest, Romania<br>
+      Open to research collaborations with universities and national R&amp;D institutes on the topics above.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>
+    <span data-lang="ro">© <span id="year"></span> Valentin Cernea. Ultima actualizare: august 2026.</span>
+    <span data-lang="en">© <span id="year-en"></span> Valentin Cernea. Last updated: August 2026.</span>
+  </p>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var html = document.documentElement;
+  var buttons = document.querySelectorAll('[data-set-lang]');
+
+  function setLang(lang) {
+    html.setAttribute('lang', lang);
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.setLang === lang));
+    });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.dataset.setLang); });
+  });
+
+  var saved;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (saved === 'ro' || saved === 'en') {
+    setLang(saved);
+  } else if (!/^ro\b/i.test(navigator.language || '')) {
+    setLang('en');
+  }
+
+  var y = String(new Date().getFullYear());
+  document.getElementById('year').textContent = y;
+  document.getElementById('year-en').textContent = y;
+})();
+</script>
+</body>
+</html>
